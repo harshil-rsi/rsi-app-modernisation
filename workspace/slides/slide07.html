@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html><head><style>
+html { background: #0A1628; }
+body { width: 720pt; height: 405pt; margin: 0; padding: 0; font-family: Arial, sans-serif; display: flex; background-image: url('../icons/bg-dark.png'); background-size: cover; }
+.wrap { width: 720pt; height: 405pt; display: flex; flex-direction: column; position: relative; }
+.top-bar { width: 720pt; height: 3pt; background: #00B8D4; }
+.header { margin: 20pt 50pt 0; display: flex; align-items: center; gap: 12pt; }
+.header img { width: 30pt; height: 30pt; }
+.content { display: flex; gap: 15pt; margin: 18pt 40pt 0; }
+.agent-card { flex: 1; background: #111D33; border-radius: 10pt; padding: 18pt; display: flex; flex-direction: column; align-items: center; border-top: 3pt solid #00D4AA; }
+.agent-card:nth-child(2) { border-top-color: #00B8D4; }
+.agent-card img { width: 36pt; height: 36pt; margin-bottom: 8pt; }
+.output-panel { background: #162236; border: 1pt solid #00D4AA; border-radius: 10pt; margin: 16pt 40pt 0; padding: 14pt 20pt; display: flex; align-items: center; gap: 14pt; }
+.output-panel img { width: 30pt; height: 30pt; flex-shrink: 0; }
+</style></head>
+<body>
+<div class="wrap">
+  <div class="top-bar"></div>
+  <div class="header">
+    <img src="../icons/plan.png">
+    <div>
+      <p style="color: #00B8D4; font-size: 10pt; font-weight: bold; letter-spacing: 3pt; margin: 0;">PLAN</p>
+      <h1 style="color: #FFFFFF; font-size: 24pt; font-weight: bold; margin: 3pt 0 0;">Strategic Migration Planning</h1>
+    </div>
+  </div>
+  <div class="content">
+    <div class="agent-card">
+      <img src="../icons/route.png">
+      <h2 style="color: #00D4AA; font-size: 13pt; font-weight: bold; margin: 0; text-align: center;">Module Prioritisation Agent</h2>
+      <p style="color: #B0BEC5; font-size: 9pt; margin: 10pt 0 0; text-align: center; line-height: 1.5;">Analyses dependencies, business criticality, risk factors, and technical complexity to determine the optimal migration order for each module</p>
+      <ul style="color: #78909C; font-size: 8pt; margin: 10pt 0 0; padding-left: 14pt; line-height: 1.6;">
+        <li>Risk-weighted scoring</li>
+        <li>Dependency graph analysis</li>
+        <li>Business impact assessment</li>
+      </ul>
+    </div>
+    <div class="agent-card">
+      <img src="../icons/waves.png">
+      <h2 style="color: #00B8D4; font-size: 13pt; font-weight: bold; margin: 0; text-align: center;">Wave Planning Agent</h2>
+      <p style="color: #B0BEC5; font-size: 9pt; margin: 10pt 0 0; text-align: center; line-height: 1.5;">Groups modules into logical migration waves considering dependencies, team capacity, business impact, and rollback strategies</p>
+      <ul style="color: #78909C; font-size: 8pt; margin: 10pt 0 0; padding-left: 14pt; line-height: 1.6;">
+        <li>Wave sequencing</li>
+        <li>Resource allocation</li>
+        <li>Rollback planning</li>
+      </ul>
+    </div>
+  </div>
+  <div class="output-panel">
+    <img src="../icons/roadmap.png">
+    <div>
+      <p style="color: #FFD54F; font-size: 11pt; font-weight: bold; margin: 0;">Output: Migration Roadmap</p>
+      <p style="color: #B0BEC5; font-size: 9pt; margin: 4pt 0 0;">Prioritised waves with risk assessments, resource allocation, and timeline projections</p>
+    </div>
+  </div>
+</div>
+</body></html>

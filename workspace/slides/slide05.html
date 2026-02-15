@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html><head><style>
+html { background: #0A1628; }
+body { width: 720pt; height: 405pt; margin: 0; padding: 0; font-family: Arial, sans-serif; display: flex; background-image: url('../icons/bg-dark.png'); background-size: cover; }
+.wrap { width: 720pt; height: 405pt; display: flex; flex-direction: column; position: relative; }
+.top-bar { width: 720pt; height: 3pt; background: #00D4AA; }
+.header { margin: 20pt 50pt 0; display: flex; align-items: center; gap: 12pt; }
+.header img { width: 30pt; height: 30pt; }
+.cards { display: flex; flex-wrap: wrap; gap: 10pt; margin: 14pt 35pt 0; justify-content: center; }
+.card { width: 200pt; background: #111D33; border-radius: 8pt; padding: 12pt; display: flex; gap: 10pt; align-items: flex-start; border-left: 3pt solid #00D4AA; }
+.card:nth-child(2) { border-left-color: #00B8D4; }
+.card:nth-child(3) { border-left-color: #FFD54F; }
+.card:nth-child(4) { border-left-color: #FF7043; }
+.card:nth-child(5) { border-left-color: #AB47BC; }
+.card img { width: 28pt; height: 28pt; flex-shrink: 0; margin-top: 2pt; }
+.card-text { flex: 1; }
+.bottom { margin: 10pt 50pt 0; }
+.tech-pill { background: #162236; border-radius: 20pt; padding: 5pt 16pt; display: inline-block; }
+</style></head>
+<body>
+<div class="wrap">
+  <div class="top-bar"></div>
+  <div class="header">
+    <img src="../icons/discover.png">
+    <div>
+      <p style="color: #00D4AA; font-size: 10pt; font-weight: bold; letter-spacing: 3pt; margin: 0;">DISCOVER</p>
+      <h1 style="color: #FFFFFF; font-size: 22pt; font-weight: bold; margin: 3pt 0 0;">Intelligent Source Analysis</h1>
+    </div>
+  </div>
+  <div class="cards">
+    <div class="card">
+      <img src="../icons/business-logic.png">
+      <div class="card-text">
+        <p style="color: #00D4AA; font-size: 10pt; font-weight: bold; margin: 0;">Business Logic Extraction</p>
+        <p style="color: #B0BEC5; font-size: 8pt; margin: 4pt 0 0; line-height: 1.4;">Parses source code to extract and document business rules, decision logic, and process flows</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="../icons/documentation.png">
+      <div class="card-text">
+        <p style="color: #00B8D4; font-size: 10pt; font-weight: bold; margin: 0;">Source Documentation</p>
+        <p style="color: #B0BEC5; font-size: 8pt; margin: 4pt 0 0; line-height: 1.4;">Auto-generates comprehensive technical documentation from legacy codebases</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="../icons/data.png">
+      <div class="card-text">
+        <p style="color: #FFD54F; font-size: 10pt; font-weight: bold; margin: 0;">Data Understanding</p>
+        <p style="color: #B0BEC5; font-size: 8pt; margin: 4pt 0 0; line-height: 1.4;">Maps data structures, schemas, relationships, and data flows across the application</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="../icons/dependency.png">
+      <div class="card-text">
+        <p style="color: #FF7043; font-size: 10pt; font-weight: bold; margin: 0;">Dependency Mapping</p>
+        <p style="color: #B0BEC5; font-size: 8pt; margin: 4pt 0 0; line-height: 1.4;">Creates complete dependency graphs showing inter-module and external system connections</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="../icons/complexity.png">
+      <div class="card-text">
+        <p style="color: #AB47BC; font-size: 10pt; font-weight: bold; margin: 0;">Complexity Mapping</p>
+        <p style="color: #B0BEC5; font-size: 8pt; margin: 4pt 0 0; line-height: 1.4;">Calculates cyclomatic complexity, coupling metrics, and identifies high-risk areas</p>
+      </div>
+    </div>
+  </div>
+  <div class="bottom">
+    <div class="tech-pill"><p style="color: #607D8B; font-size: 9pt; margin: 0; text-align: center;">Powered by AST Parsing &nbsp; | &nbsp; GenAI &nbsp; | &nbsp; Static Code Analysis</p></div>
+  </div>
+</div>
+</body></html>
